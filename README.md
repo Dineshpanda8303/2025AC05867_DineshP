@@ -53,7 +53,7 @@ before scaling with a `StandardScaler`.
 
 ## c. GitHub Repository Link
 
-> https://github.com/Dineshp-BITS/2025AC05867_Dinesh_ML_Assignment/tree/main/ML
+> https://github.com/Dineshpanda8303/2025AC05867_DineshP
 
 *(The repo contains `app.py`, `requirements.txt`, `README.md`, `test_data.csv`, `model/` with the training
 script and all saved model files.)*
